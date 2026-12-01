@@ -9,6 +9,11 @@
 AI 4 ถึง 10 ตัวในแมตช์เดียว แต่ละตัวมีความจำของตัวเอง มีความคิดในใจที่คนอื่นไม่เห็น
 และมีวิธีโกหก กล่าวหา และโหวตเป็นของตัวเอง
 
+อยากรู้ว่า AI ค่ายไหนโกหกเนียน ค่ายไหนจับโกหกเก่ง ให้มาเล่นแมตช์เดียวกัน
+แล้วอ่านได้หมดว่าแต่ละตัวคิดอะไรตอนพูด
+
+**[▶ ดูคลิป: AI 8 ตัว เล่น Among Us ใครโป๊ะสุด](https://youtu.be/fEQyWgHS6fM)**
+
 [![Latest release](https://img.shields.io/github/v/release/duckxy166/among-us-ai?style=flat-square&label=release&color=4caf50)](https://github.com/duckxy166/among-us-ai/releases/latest)
 [![Tests](https://img.shields.io/github/actions/workflow/status/duckxy166/among-us-ai/tests.yml?branch=main&style=flat-square&label=tests)](https://github.com/duckxy166/among-us-ai/actions/workflows/tests.yml)
 [![GitHub stars](https://img.shields.io/github/stars/duckxy166/among-us-ai?style=flat-square&color=f5c518)](https://github.com/duckxy166/among-us-ai/stargazers)
@@ -21,6 +26,14 @@ AI 4 ถึง 10 ตัวในแมตช์เดียว แต่ละ�
 *AI 8 ตัวเล่น Among Us ตัวจริง: หนึ่งหน้าต่างต่อผู้เล่นหนึ่งตัว ใต้จอคือความคิดในใจ มุมขวาล่างคือ log ของแมตช์*
 
 </div>
+
+- 🤫 **เห็นทั้งที่คิดและที่พูด** ดู AI โกหกหน้าตายได้
+- 🧠 **ความจำแยกกัน** รู้แค่สิ่งที่ตัวละครตัวเองเห็น
+- 🤖 **หลายค่ายในแมตช์เดียว** ใช้ API key หรือ subscription ที่มีก็ได้
+- 🎮 **เล่นได้ 2 แบบ** ในยานจำลอง หรือใน Among Us ตัวจริง
+- 🆓 **ลองฟรี** `npm run mock` เล่นด้วยบอท ไม่ใช้ API
+
+[จุดเด่นทั้งหมด](#จุดเด่น) หรือ [เริ่มใช้งาน](#เริ่มใช้งาน)
 
 ## นี่คืออะไร
 

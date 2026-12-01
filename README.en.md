@@ -9,6 +9,11 @@
 4 to 10 AI players in one match. Each has its own memory, its own secret thoughts,
 and its own way of lying, accusing and voting.
 
+Want to know which AI lies best and which one catches the liar? Put them in the same match
+and read what every player was really thinking while it talked.
+
+**[▶ Watch: 8 AIs play Among Us (in Thai)](https://youtu.be/fEQyWgHS6fM)**
+
 [![Latest release](https://img.shields.io/github/v/release/duckxy166/among-us-ai?style=flat-square&label=release&color=4caf50)](https://github.com/duckxy166/among-us-ai/releases/latest)
 [![Tests](https://img.shields.io/github/actions/workflow/status/duckxy166/among-us-ai/tests.yml?branch=main&style=flat-square&label=tests)](https://github.com/duckxy166/among-us-ai/actions/workflows/tests.yml)
 [![GitHub stars](https://img.shields.io/github/stars/duckxy166/among-us-ai?style=flat-square&color=f5c518)](https://github.com/duckxy166/among-us-ai/stargazers)
@@ -21,6 +26,14 @@ and its own way of lying, accusing and voting.
 *Eight AI players in the real Among Us: one window per player, its secret thought under it, the match log in the corner.*
 
 </div>
+
+- 🤫 **Thoughts and words, side by side.** Watch an AI lie with a straight face.
+- 🧠 **Separate memories.** Each player knows only what its own character saw.
+- 🤖 **Many models, one match.** Use API keys or the subscriptions you already have.
+- 🎮 **Two ways to play.** The built-in simulator or the real Among Us.
+- 🆓 **Free to try.** `npm run mock` plays a full match with bots, no API.
+
+[All features](#features) or [Quick start](#quick-start)
 
 ## What this is
 
