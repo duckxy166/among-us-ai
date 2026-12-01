@@ -87,7 +87,7 @@ A pull request that changes behaviour updates its page in the same pull request:
 | The real game or the AUBridge mod | [docs/REAL_GAME.md](docs/REAL_GAME.md), [mod/README.md](mod/README.md) |
 | A new term | [CONTEXT.md](CONTEXT.md) |
 
-The READMEs (`README.md` in Thai, `README.en.md` in English) stay a short landing page without reference
+The READMEs (`README.md` in English, `README.th.md` in Thai) stay a short landing page without reference
 tables. They are twins with the same sections; write the Thai as natural Thai, not word for word.
 
 ## Releases
