@@ -1,6 +1,6 @@
 {
   "name": "duckxy-among-ai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Among AI: a multi-model arena where Claude, GPT, Gemini, DeepSeek, Kimi and friends play an Among Us-style game with separate memories, secret thoughts and a match viewer. Made by Duckxy.",
   "bin": {
     "among-ai": "src/cli.js"
