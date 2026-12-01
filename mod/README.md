@@ -13,6 +13,16 @@ commit `f54703c`), under the MIT license. [LICENSE](LICENSE) here keeps their co
 changes below are by Duckxy under the same license. Upstream's protocol specs (`mod/SPEC-bridge.md`,
 `mod/SPEC-body.md`) and notes are in the upstream repository.
 
+## Disclaimer
+
+> This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not
+> endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are
+> property of Innersloth LLC. © Innersloth LLC.
+
+This is the text Innersloth's [mod policy](https://www.innersloth.com/among-us-mod-policy/) asks every mod to show.
+The policy also asks for the mod stamp on screen during all gameplay: Reactor calls `ShowModStamp()` when the
+main menu loads.
+
 ## Changes from upstream
 
 | Where | Change | Why |

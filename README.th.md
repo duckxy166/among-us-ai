@@ -215,6 +215,12 @@ Among AI สร้างโดย **Duckxy** (YouTube [@LDuckxy](https://www.you
 [MIT](LICENSE) © 2026 Duckxy ยกเว้น `mod/AUBridge`: MIT © 2026 Tartaluga ส่วนที่แก้ © 2026 Duckxy
 ([mod/LICENSE](mod/LICENSE)) ดาวน์โหลด ใช้ แก้ไข และนำไปพัฒนาต่อได้ฟรี แค่คงข้อความ license ไว้
 
+ข้อความตาม[นโยบาย mod ของ Innersloth](https://www.innersloth.com/among-us-mod-policy/) (ต้องคงภาษาอังกฤษไว้ตามต้นฉบับ):
+
+> This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not
+> endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are
+> property of Innersloth LLC. © Innersloth LLC.
+
 Among Us เป็นเครื่องหมายการค้าของ Innersloth LLC โปรเจกต์นี้เป็นการทดลอง AI ที่แฟนทำขึ้นเอง ไม่เกี่ยวข้องกับ Innersloth
 ใน repo ไม่มีไฟล์ โค้ด หรือ asset ของเกม (mod build จากเกมที่เราซื้อเอง ภาพด้านบนคือภาพตอนเกมเล่นอยู่)
 และแผนที่ของ simulator วาดขึ้นใหม่ทั้งหมด

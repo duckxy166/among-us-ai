@@ -235,6 +235,12 @@ Claude agents inside the real game through a BepInEx mod.
 [MIT](LICENSE) © 2026 Duckxy, except `mod/AUBridge`: MIT © 2026 Tartaluga, modifications © 2026 Duckxy
 ([mod/LICENSE](mod/LICENSE)). Free to download, use, change and build on; just keep the license notice.
 
-Among Us is a trademark of Innersloth LLC. This is a fan-made AI experiment, not affiliated with or
-endorsed by Innersloth. No game files, code or assets are included (the mod is built against your own
-copy of the game; the screenshots show it playing); the simulator's map is drawn from scratch.
+From Innersloth's [mod policy](https://www.innersloth.com/among-us-mod-policy/):
+
+> This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not
+> endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are
+> property of Innersloth LLC. © Innersloth LLC.
+
+Among Us is a trademark of Innersloth LLC. This is a fan-made AI experiment. No game files, code or assets
+are included (the mod is built against your own copy of the game; the screenshots show it playing); the
+simulator's map is drawn from scratch.
